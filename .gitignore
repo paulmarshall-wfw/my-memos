@@ -1,0 +1,24 @@
+.DS_Store
+docs/.DS_Store
+
+# Xcode / Swift
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+.build/
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+.tmp/
